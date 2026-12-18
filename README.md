@@ -9,7 +9,7 @@ I build small, hard things in Rust, mostly for old hardware that deserves anothe
 - **[tarssh](https://github.com/tymrek/tarssh)** (fork): an SSH tarpit, extended for Linux with Landlock + seccomp sandboxing, systemd socket activation, endlessh-style random banners and structured logging.
 - **[FACET-simulation](https://github.com/tymrek/FACET-simulation)**: a simulator for a low-Earth-orbit shell of small, laser-linked telescopes for planetary defence and open-access astronomy.
 - **[uutils/coreutils](https://github.com/uutils/coreutils/pulls?q=author%3Atymrek)**: writing tests for the Rust rewrite of GNU coreutils (first PRs in review).
-- **vanityhost** *(private for now)*: an installer that turns one config file into a hardened, observable host for small websites. Incus containers, nftables, WireGuard-only admin, and a Rust alerting daemon that pages by DEFCON level.
+- **[vanityhost](https://github.com/tymrek/vanityhost)**: an installer that turns one config file into a hardened, observable host for small websites. Incus containers, nftables, WireGuard-only admin, and a Rust alerting daemon that pages by DEFCON level.
 
 **How I like to build:** defence in depth, everything logged, every layer tested and documented.
 
